@@ -1,0 +1,22 @@
+name: industrialinspect
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=2.2.6
+  - pandas
+  - matplotlib
+  - pillow
+  - pyyaml
+  - tqdm
+  - scikit-learn
+  - opencv
+  - pytest
+  - pip:
+      - torch==2.11.0
+      - torchvision==0.26.0
+      - torchaudio==2.11.0

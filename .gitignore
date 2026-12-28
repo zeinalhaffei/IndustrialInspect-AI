@@ -1,0 +1,32 @@
+
+# Dataset
+data/
+
+# Model checkpoints
+*.pth
+*.pt
+*.onnx
+*.engine
+
+# Training outputs
+outputs/
+runs/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# System
+.DS_Store
