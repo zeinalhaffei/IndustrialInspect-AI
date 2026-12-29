@@ -1,0 +1,28 @@
+
+dataset:
+  name: mvtec_ad_2
+  root_env: MVTEC_AD2_ROOT
+
+  categories:
+    - can
+    - fabric
+    - fruit_jelly
+    - rice
+    - sheet_metal
+    - vial
+    - wallplugs
+    - walnuts
+
+  splits:
+    train: train
+    validation: validation
+    test: test_public
+
+  image:
+    color_mode: RGB
+    normalization: zero_one
+
+  mask:
+    binary: true
+    normal_value: 0
+    anomaly_value: 1
