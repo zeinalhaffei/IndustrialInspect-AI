@@ -18,10 +18,12 @@ class MVTecAD2Dataset(Dataset):
         root,
         category,
         split="train",
+        transform=None,
     ):
         self.root = Path(root)
         self.category = category
         self.split = split
+        self.transform = transform
 
         self.category_dir = self.root / category
 
@@ -173,7 +175,7 @@ class MVTecAD2Dataset(Dataset):
             np.ascontiguousarray(mask[None, :, :])
         )
 
-        return {
+        result = {
             "image": image_tensor,
             "mask": mask_tensor,
             "label": torch.tensor(
@@ -186,3 +188,8 @@ class MVTecAD2Dataset(Dataset):
                 str(mask_path) if mask_path else ""
             ),
         }
+
+        if self.transform is not None:
+            result = self.transform(result)
+
+        return result
