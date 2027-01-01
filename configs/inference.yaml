@@ -1,0 +1,13 @@
+inference:
+  device: auto
+
+  anomaly_score:
+    method: topk
+    topk_ratio: 0.01
+
+  threshold:
+    method: quantile
+    quantile: 0.99
+
+  visualization:
+    heatmap_alpha: 0.45

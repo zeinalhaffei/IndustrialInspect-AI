@@ -1,0 +1,4 @@
+device,batch_size,mean_latency_ms,median_latency_ms,p95_latency_ms,fps,peak_gpu_memory_mib
+cuda,1,1.3606,1.344,1.4952,734.97,3.82
+cuda,4,4.6142,4.597,4.733,866.88,12.82
+cpu,1,47.1727,46.2109,53.792,21.2,

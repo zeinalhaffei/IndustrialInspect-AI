@@ -1,0 +1,19 @@
+{
+    "model": "convolutional_autoencoder",
+    "category": "can",
+    "checkpoint_epoch": 29,
+    "checkpoint": "outputs/checkpoints/autoencoder/can/20270101_223443_157163/best.pt",
+    "test_samples": 162,
+    "evaluation_resolution": "original",
+    "anomaly_map_interpolation": "bilinear",
+    "pixel_auroc": 0.8120644647101364,
+    "pixel_average_precision": 0.00031650379834916335,
+    "normal_pixels": 370246668,
+    "anomalous_pixels": 15348,
+    "anomaly_pixel_ratio": 4.1451726984601085e-05,
+    "num_bins": 65536,
+    "metric_method": "histogram_approximation",
+    "aupro_005": 0.13036499777228489,
+    "aupro_030": 0.46004399296290327,
+    "defect_regions": 96
+}
